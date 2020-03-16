@@ -10,7 +10,7 @@ The data files are restricted only to .txt file (obtained as output of the C++ p
 where \\(d, x, y, e\\)   are the detector ID, x-loaction, y-location and the energy respectively.
 In this notbook, the following are visualized
 1. Energy spectrum of the data
-2. LORS per detctor pair \\(R_{ij}\\)
+2. LORS per detctor pair <a href="https://www.codecogs.com/eqnedit.php?latex=R_{ij}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?R_{ij}" title="R_{ij}" /></a>
 3. Fansum algorithm to generate more statistically significant values of $R_{ij}$ 
 4. Energy spectrum per LOR, denoted as $E_{ij}$
 
